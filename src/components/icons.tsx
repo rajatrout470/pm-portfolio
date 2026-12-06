@@ -155,6 +155,17 @@ export function ChevronRightIcon({ className }: IconProps) {
   );
 }
 
+export function SparkleStarIcon({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className}>
+      <path
+        d="M12 1.5c.7 4.8 2.2 7.4 6.5 8.5-4.3 1.1-5.8 3.7-6.5 8.5-.7-4.8-2.2-7.4-6.5-8.5C9.8 8.9 11.3 6.3 12 1.5Z"
+        fill="currentColor"
+      />
+    </svg>
+  );
+}
+
 export function CloudIcon({ className }: IconProps) {
   return (
     <svg viewBox="0 0 24 24" fill="none" className={className}>

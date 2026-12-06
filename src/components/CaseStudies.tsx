@@ -70,6 +70,26 @@ const CASE_STUDIES: CaseStudy[] = [
       "Analytics strategy",
     ],
   },
+  {
+    title: "Running delivery for a WhatsApp AI money manager",
+    context: "Nyvo — consumer wealth-tech (2-month engagement)",
+    role: "Product & Project Manager",
+    challenge:
+      "Nyvo, a SEBI-registered investment advisory, needed to ship Owl — an AI money manager on WhatsApp that reviews a family's mutual funds, debt, insurance and tax. Users are trusting it with their family's finances, so every number has to be accurate and every delivery compliant — there was no room for scope to drift or context to get lost between product and engineering.",
+    action:
+      "Ran the full 2-month build in ClickUp — scoping the roadmap, planning sprints, and coordinating the engineering team day to day. Stayed close enough to the tech to ship pieces of the product myself: investment insights, loan interest-rate logic, and a new real-estate asset type.",
+    results: [
+      "Shipped Owl's investment, debt, insurance and tax modules in 2 months",
+      "Kept delivery on a tight, compliance-sensitive timeline with no missed sprints",
+      "Contributed hands-on fixes and features alongside managing the roadmap",
+    ],
+    skills: [
+      "Product & project management",
+      "ClickUp sprint planning",
+      "Fintech/compliance delivery",
+      "Cross-functional engineering coordination",
+    ],
+  },
 ];
 
 export default function CaseStudies() {

@@ -1,5 +1,13 @@
 const ROLES = [
   {
+    period: "2-month engagement",
+    title: "Product & Project Manager",
+    company: "Nyvo",
+    description:
+      "Ran delivery for Owl, a WhatsApp AI money manager, in ClickUp — scoping the roadmap and coordinating engineering, while personally shipping investment insights and loan-calculation features.",
+    stack: null,
+  },
+  {
     period: "Dec 2025 – Present",
     title: "Associate Product Manager",
     company: "FlyWl",

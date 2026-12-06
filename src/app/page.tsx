@@ -1,4 +1,5 @@
 import Nav from "@/components/Nav";
+import WelcomeBanner from "@/components/WelcomeBanner";
 import Hero from "@/components/Hero";
 import WorkPreview from "@/components/WorkPreview";
 import About from "@/components/About";
@@ -12,6 +13,7 @@ export default function Home() {
   return (
     <>
       <Nav />
+      <WelcomeBanner />
       <main className="mx-auto w-full max-w-6xl px-5 sm:px-10 lg:px-16">
         <Hero />
         <WorkPreview />

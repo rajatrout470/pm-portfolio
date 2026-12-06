@@ -13,7 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rajat Kumar Rout — Project Manager",
+  title: "Rajat Kumar Rout — Project Manager & Operations",
   description:
     "Project manager with 4 years running 0-to-1 initiatives, automating operations, and managing cross-functional and partner relationships at fast-moving startups.",
 };

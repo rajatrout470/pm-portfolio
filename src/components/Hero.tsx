@@ -6,9 +6,7 @@ export default function Hero() {
       </div>
 
       <h1 className="mt-8 max-w-2xl text-4xl font-semibold leading-tight tracking-tight sm:text-5xl lg:text-6xl">
-        Hey, I&apos;m Rajat.
-        <br />
-        Project Manager &amp; Ops.
+        I take ownership and keep things moving.
       </h1>
 
       <p className="mt-5 max-w-md text-base leading-relaxed text-muted lg:text-lg">
